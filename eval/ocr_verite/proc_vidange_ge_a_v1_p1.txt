@@ -1,0 +1,54 @@
+NORDAL ÉNERGIE    Procédure de vidange huile moteur GA-250 (v1)  · Réf. NE-GA250-P04  · v1 (2023-04)
+
+
+
+
+
+ NORDAL Énergie
+
+Procédure de vidange huile
+moteur GA-250 (v1)
+
+ Procédure de maintenance
+
+
+
+
+ Champ                                Valeur
+
+ Référence document                     NE-GA250-P04
+
+  Version                                v1 (2023-04)
+
+ Équipement(s)                            GE-A-01
+
+  Habilitation                                 Technicien de maintenance habilité
+
+ 1. Objet et domaine
+
+ Remplacer l'huile moteur et le filtre à huile du GE-A-01. Périodicité : toutes les 250 heures de
+ fonctionnement ou tous les 6 mois, au premier terme atteint.
+
+ 2. Sécurité et équipements de protection
+
+ •  Chaussures de sécurité, gants de protection chimique, lunettes
+
+ •  Protections auditives si le groupe voisin est en marche
+
+ • Groupe consigné (voir fiche de consignation)
+
+ Outillage et consommables
+
+ •  Clé à douille 24 mm, clé à filtre
+
+ •  Clé dynamométrique (40–60 N·m)
+
+ • Bac de récupération ≥ 35 L, absorbants
+
+ • 28 L d'huile SAE 15W-40 (API CI-4), filtre FH-250
+
+
+
+
+
+Document synthétique — équipement, fabricant et site fictifs — projet MaintiDoc (EMSI 2026)                       Page 1 / 2

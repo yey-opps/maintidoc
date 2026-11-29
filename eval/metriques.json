@@ -1,0 +1,117 @@
+{
+  "questions": 20,
+  "questions_evaluees": 17,
+  "questions_acces": 3,
+  "duree_secondes": 24.2,
+  "modeles": {
+    "texte": "bge-m3",
+    "image": "openclip-xlmr-b32"
+  },
+  "rrf_k_defaut": 10,
+  "poids": {
+    "texte": 1.0,
+    "image_texte": 0.5,
+    "photo": 1.0
+  },
+  "configurations": {
+    "texte": {
+      "recall@5": 1.0,
+      "mrr@10": 0.853,
+      "trouves_top5": 17
+    },
+    "texte_images": {
+      "recall@5": 1.0,
+      "mrr@10": 0.902,
+      "trouves_top5": 17
+    },
+    "texte_images_k60": {
+      "recall@5": 1.0,
+      "mrr@10": 0.858,
+      "trouves_top5": 17
+    }
+  },
+  "par_type": {
+    "texte": {
+      "photo": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 0.75
+      },
+      "ambigu": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 0.625
+      },
+      "contradictoire": {
+        "n": 3,
+        "recall@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "texte": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 0.9
+      },
+      "figure": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    "texte_images": {
+      "photo": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 0.9
+      },
+      "ambigu": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 0.667
+      },
+      "contradictoire": {
+        "n": 3,
+        "recall@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "texte": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "figure": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 0.75
+      }
+    },
+    "texte_images_k60": {
+      "photo": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 0.85
+      },
+      "ambigu": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 0.667
+      },
+      "contradictoire": {
+        "n": 3,
+        "recall@5": 1.0,
+        "mrr@10": 0.833
+      },
+      "texte": {
+        "n": 5,
+        "recall@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "figure": {
+        "n": 2,
+        "recall@5": 1.0,
+        "mrr@10": 0.75
+      }
+    }
+  },
+  "acces_respecte": "9/9 (question × configuration)"
+}

@@ -9,13 +9,13 @@
 .venv/
 venv/
 __pycache__/
+.pytest_cache/
 *.pyc
 .ipynb_checkpoints/
 
-# Données et modèles lourds (non versionnés)
-data/index/
-data/qdrant/
-data/minio/
+# Données générées et modèles lourds (non versionnés)
+data/
+qdrant_storage/
 models/
 *.safetensors
 *.bin

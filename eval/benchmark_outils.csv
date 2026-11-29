@@ -1,0 +1,5 @@
+composant,option,qualite,temps,memoire,licence,decision,conditions
+OCR,tesseract 5.3.4,CER 18.1% ; 96.3% des mots retrouvés (4 pages scannées),6.9 s pour 4 pages (+1.5 s de chargement),540 Mo (pic RAM, processus + sous-processus),Apache 2.0,Retenu
+OCR,easyocr 1.7.2,CER 17.0% ; 93.5% des mots retrouvés (4 pages scannées),101.5 s pour 4 pages (+3.3 s de chargement),4461 Mo (pic RAM, processus + sous-processus),Apache 2.0,Écarté
+Encodeur texte-image,"st-clip-multilingue — sentence-transformers clip-ViT-B-32-multilingual-v1 (texte, 50+ langues) + clip-ViT-B-32 (image)",15 figures attendues retrouvées sur 20 (top 5) ; 5/6 photos reconnues (rang 1),5.8 s pour 37 images (+20.5 s de chargement),716 Mo (pic RAM),Apache 2.0 (poids OpenAI CLIP : MIT),Écarté,"mêmes 37 images et 20 questions, même machine (Windows AMD64, CPU)"
+Encodeur texte-image,"openclip-xlmr-b32 — OpenCLIP xlm-roberta-base-ViT-B-32, poids laion5b_s13b_b90k",17 figures attendues retrouvées sur 20 (top 5) ; 5/6 photos reconnues (rang 1),6.2 s pour 37 images (+30.9 s de chargement),948 Mo (pic RAM),MIT,Retenu,"mêmes 37 images et 20 questions, même machine (Windows AMD64, CPU)"

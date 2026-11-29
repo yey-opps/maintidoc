@@ -1,0 +1,25 @@
+# Utilisateurs fictifs de MaintiDoc (livrable 2).
+# Les groupes correspondent à la colonne groupe_acces de corpus/inventaire.csv.
+# Aucune donnée personnelle réelle ; pas de mot de passe ici (l'authentification JWT arrive en semaine 4).
+
+groupes:
+  techniciens_ge: "Techniciens groupes électrogènes (famille_1)"
+  techniciens_onduleurs: "Techniciens onduleurs (famille_2)"
+  responsables: "Responsables de maintenance (deux familles, notes de service)"
+
+utilisateurs:
+  tech_ge_01:
+    nom: "Technicien GE 1 (fictif)"
+    groupes: [techniciens_ge]
+  tech_ge_02:
+    nom: "Technicien GE 2 (fictif)"
+    groupes: [techniciens_ge]
+  tech_ond_01:
+    nom: "Technicien onduleurs 1 (fictif)"
+    groupes: [techniciens_onduleurs]
+  tech_ond_02:
+    nom: "Technicien onduleurs 2 (fictif)"
+    groupes: [techniciens_onduleurs]
+  resp_01:
+    nom: "Responsable de maintenance (fictif)"
+    groupes: [responsables]

@@ -1,0 +1,47 @@
+# MaintiDoc — livrable 2. Python 3.10 à 3.13 (testé sous 3.13).
+# Versions figées : installation testée avec exactement ces versions.
+
+# --- extraction, OCR
+PyMuPDF==1.25.5
+pytesseract==0.3.13
+easyocr==1.7.2
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+pillow==11.1.0
+numpy==2.2.3
+
+# --- modèles (BGE-M3, CLIP multilingue)
+torch==2.6.0
+torchvision==0.21.0
+sentence-transformers==3.4.1
+transformers==4.48.3
+tokenizers==0.21.4
+huggingface_hub==0.36.2
+safetensors==0.8.0
+open_clip_torch==2.30.0
+timm==1.0.14
+ftfy==6.3.1
+
+# --- stockage
+qdrant-client==1.13.3
+psycopg[binary]==3.2.4
+minio==7.2.15
+
+# --- API et interface
+fastapi==0.115.8
+starlette==0.45.3
+pydantic==2.14.4
+uvicorn==0.34.0
+python-multipart==0.0.20
+streamlit==1.42.0
+
+# --- utilitaires, évaluation, tests
+PyYAML==6.0.2
+python-dotenv==1.0.1
+pandas==2.2.3
+requests==2.32.3
+RapidFuzz==3.12.1
+psutil==6.1.1
+httpx==0.28.1
+anyio==4.16.0
+pytest==8.3.4

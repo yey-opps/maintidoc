@@ -1,0 +1,45 @@
+VOLTARIS                  Mise en bypass de maintenance VA-20 (v1)  · Réf. VO-VA20-P05  · v1 (2023-09)
+
+
+
+
+
+                         Figure 1 — Repérage des interrupteurs Q1, Q2, Q3, Q4 et QB
+
+ 3. Mode opératoire
+
+ Mise en bypass de maintenance
+
+ 1  Prévenir l'exploitation.
+
+ 2 Fermer l'interrupteur de bypass de maintenance Q3.
+
+ 3 Commander le transfert sur bypass statique depuis le menu (voyant JAUNE).
+
+ 4  Ouvrir Q4 (sortie onduleur).
+
+ 5  Ouvrir Q1 puis QB.
+
+ 6  Arrêter l'onduleur (OFF).
+
+ Retour en mode normal
+
+ 1 Fermer Q1 et QB, démarrer l'onduleur (ON).
+
+ 2 Fermer Q4.
+
+ 3  Ouvrir Q3.
+
+ 4 Commander le retour online.
+
+ 4. Contrôles et traçabilité
+
+ • Aucune coupure de charge constatée
+
+ • Manœuvres reportées dans l'historique
+
+
+
+
+
+Document synthétique — équipement, fabricant et site fictifs — projet MaintiDoc (EMSI 2026)                       Page 2 / 2

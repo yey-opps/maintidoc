@@ -1,0 +1,9 @@
+moteur,document_id,page,cer,mots_retrouves,temps_s,extrait
+tesseract,proc_vidange_ge_a_v1,1,0.026,0.982,1.7,NORDAL ÉNERGIE Procédure de vidange huile moteur GA-250 (v1) : Réf. NE-GA250-P04 : v1 (2023-04) NORDAL Énergie Procédure de vidange huile moteur GA-250 (v1) Pro
+tesseract,proc_vidange_ge_a_v1,2,0.104,0.975,2.0,NORDAL ÉNERGIE Procédure de vidange huile moteur GA-250 (v1) : Réf. NE-GA250-P04 : Points de vidange - GE-A-01 Bouchon remplissage Carter moteur Bouchon vidange
+tesseract,proc_bypass_ups_a_v1,1,0.073,0.960,1.5,VOLTARIS Mise en bypass de maintenance VA-20 (v1) : Réf. VO-VA20-P05 : v1 (2023-09) VOLTARIS | Mise en bypass de maintenance VA-20 (v1) | Procédure de maintenan
+tesseract,proc_bypass_ups_a_v1,2,0.521,0.937,1.7,VOLTARIS Mise en bypass de maintenance VA-20 (v1) : Réf. VO-VA20-P05 : Schéma synoptique - onduleur VA-20 Bypass de maintenance (manuéi) Bypass statique (thyris
+easyocr,proc_vidange_ge_a_v1,1,0.040,0.939,25.0,NORDAL ÉNERGIE Procédure de vidange huile moteur GA-250 (vl) Réf. NE-GA250-PO4 vl (2023-04) NORDAL Énergie Procédure de vidange huile moteur GA-250 (vl) Procédu
+easyocr,proc_vidange_ge_a_v1,2,0.117,0.946,26.7,"NORDAL ENERGIE Procédure de vidange huile moteur GA-250 (vl) Réf. NE-GA250-P04 vl (2023-04) Points de vidange ' GE-A-01 Houchpo remulissaoe Eltre Jauq"" nuile Ca"
+easyocr,proc_bypass_ups_a_v1,1,0.039,0.920,24.7,VOLTARIS Mise en bypass de maintenance VA-20 (vl) Réf. VO-VA2O-PO5 vl (2023-09) VOLTARIS Mise en bypass de maintenance VA-20 (vl) Procédure de maintenance Champ
+easyocr,proc_bypass_ups_a_v1,2,0.482,0.937,25.1,VOLTARIS Mise en bypass de maintenance VA-20 (vl) Réf. VO-VAZO-Po5 vl (2023-09) Schema synoptique { onduleur VA-20 Bypass de mnaintenance (monuci) Entrce Q2 byp

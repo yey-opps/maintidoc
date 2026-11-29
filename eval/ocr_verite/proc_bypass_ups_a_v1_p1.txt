@@ -1,0 +1,50 @@
+VOLTARIS                  Mise en bypass de maintenance VA-20 (v1)  · Réf. VO-VA20-P05  · v1 (2023-09)
+
+
+
+
+
+ VOLTARIS
+
+Mise en bypass de maintenance
+VA-20 (v1)
+
+ Procédure de maintenance
+
+
+
+
+ Champ                                Valeur
+
+ Référence document                     VO-VA20-P05
+
+  Version                                v1 (2023-09)
+
+ Équipement(s)                            UPS-A-01
+
+  Habilitation                                 Technicien de maintenance habilité
+
+ 1. Objet et domaine
+
+ Transférer la charge de l'UPS-A-01 sur le bypass de maintenance afin d'intervenir sur l'onduleur
+ sans couper les équipements alimentés.
+
+ 2. Sécurité et équipements de protection
+
+ •  Gants isolants classe 0 et écran facial
+
+ •  Outillage isolé 1 000 V
+
+ •  Vêtements sans partie métallique, bijoux retirés
+
+ Outillage et consommables
+
+ •  Clé de manœuvre Q3
+
+ • Cadenas de consignation
+
+
+
+
+
+Document synthétique — équipement, fabricant et site fictifs — projet MaintiDoc (EMSI 2026)                       Page 1 / 2

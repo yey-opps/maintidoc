@@ -1,0 +1,44 @@
+# Services de MaintiDoc : base vectorielle, métadonnées, fichiers.
+#   copy .env.example .env   (puis renseigner les mots de passe)
+#   docker compose up -d
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.13.4
+    ports:
+      - "6333:6333"   # API REST + tableau de bord : http://localhost:6333/dashboard
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16.6
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD dans .env}
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"   # port de la machine configurable (conflit avec un PostgreSQL local)
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  # MinIO a retiré ses images de Docker Hub (sept. 2026) et Quay exige une authentification :
+  # on utilise l'image MinIO de Chainguard, la seule distribution gratuite restante (tag « latest » uniquement).
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    command: ["server", "/data", "--console-address", ":9001"]
+    user: "0:0"       # accès en écriture au volume Docker
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?définir MINIO_ROOT_USER dans .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?définir MINIO_ROOT_PASSWORD dans .env}
+    ports:
+      - "9000:9000"   # API S3
+      - "9001:9001"   # console web
+    volumes:
+      - minio_data:/data
+    restart: unless-stopped
+
+volumes:
+  qdrant_data:
+  pg_data:
+  minio_data:

@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant orange allumé sur ce panneau ?,photos/q01_panneau_ge.jpg,tech_ge_01,manuel_ge_a p.5 ; codes_alarme_ge_a p.2 ; photo_panneau_ge_a p.1,photo
+Q02,Quelle est cette alarme et que faut-il faire ?,photos/q02_ecran_onduleur.jpg,tech_ond_01,codes_alarme_ups_b p.2 ; manuel_ups_b p.10 ; photo_ecran_alarme_ups_b p.1,photo
+Q03,Un bloc de batterie est déformé comme sur la photo : quelles précautions prendre ?,photos/q03_bloc_batterie.jpg,tech_ond_01,fiche_securite_batteries_plomb p.1 ; manuel_ups_b p.10 ; photo_batteries_ups_b p.1 ; historique_ups_b_02 p.2,photo
+Q04,L'onduleur affiche ce voyant : est-ce une panne ?,photos/q04_panneau_onduleur.jpg,tech_ond_01,manuel_ups_a p.5 ; codes_alarme_ups_a p.2 ; photo_panneau_ups_a p.1,photo
+Q05,De quel modèle de groupe électrogène s'agit-il et quelle est sa puissance ?,photos/q05_plaque.jpg,tech_ge_01,photo_plaque_ge_a p.1 ; manuel_ge_a p.4,photo
+Q06,Le voyant orange de ce groupe est allumé : que dois-je vérifier ?,photos/q06_voyant_orange.jpg,tech_ge_01,manuel_ge_b p.5 ; manuel_ge_b p.9 ; codes_alarme_ge_b p.2 ; photo_panneau_ge_b p.1,ambigu
+Q07,Tous les combien faut-il faire la vidange de l'huile moteur du GE-A-01 ?,,tech_ge_01,proc_vidange_ge_a_v2 p.1 ; proc_vidange_ge_a_v1 p.1 ; manuel_ge_a p.7,contradictoire
+Q08,"Pour la mise en bypass de maintenance du VA-20, faut-il fermer Q3 avant ou après le transfert sur bypass statique ?",,tech_ond_01,proc_bypass_ups_a_v2 p.1 ; proc_bypass_ups_a_v2 p.2 ; proc_bypass_ups_a_v1 p.1 ; proc_bypass_ups_a_v1 p.2,contradictoire
+Q09,À quelle température du liquide de refroidissement la préalarme du GE-A-01 se déclenche-t-elle ?,,tech_ge_01,manuel_ge_a p.8 ; manuel_ge_a p.5 ; codes_alarme_ge_a p.2 ; historique_ge_a_01 p.2,contradictoire
+Q10,Que signifie un voyant orange fixe ?,,resp_01,manuel_ge_a p.5 ; manuel_ge_b p.5 ; manuel_ups_a p.5 ; manuel_ups_b p.5,ambigu
+Q11,Comment remplacer les batteries de démarrage du GB-500 ?,,tech_ge_01,proc_batterie_demarrage_ge_b p.1 ; proc_batterie_demarrage_ge_b p.2,texte
+Q12,Quel couple de serrage appliquer aux connexions des batteries de l'armoire AB-60 ?,,tech_ond_01,schema_batteries_ups_b p.1 ; manuel_ups_b p.7 ; manuel_ups_b p.10,texte
+Q13,Montre-moi le schéma unifilaire avec l'inverseur de source,,tech_ge_01,schema_electrique_ge_a p.1,figure
+Q14,Schéma du transfert de carburant depuis la cuve externe,,tech_ge_01,schema_carburant_ge_b p.2,figure
+Q15,Que signifie le code B18 ?,,tech_ge_01,codes_alarme_ge_b p.2 ; manuel_ge_b p.8 ; manuel_ge_b p.9,texte
+Q16,Quels registres Modbus donnent la température du liquide et la pression d'huile ?,,tech_ge_01,registres_modbus_ge_a p.2,texte
+Q17,Quelles interventions ont été réalisées sur le module 2 de l'UPS-B-02 ?,,tech_ond_01,historique_ups_b_02 p.2,texte
+Q18,Procédure de mise en bypass de maintenance de l'onduleur VA-20,,tech_ge_01,aucun (accès refusé),acces
+Q19,Note de service sur l'astreinte des onduleurs,,tech_ond_01,aucun (accès refusé),acces
+Q20,Que signifie l'alarme M17 affichée sur cet onduleur VB-60M ?,photos/q02_ecran_onduleur.jpg,tech_ge_01,aucun (accès refusé),acces
